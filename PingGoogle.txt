@@ -1,0 +1,11 @@
+
+Pinging google.com [142.251.12.101] with 32 bytes of data:
+Reply from 142.251.12.101: bytes=32 time=84ms TTL=255
+Reply from 142.251.12.101: bytes=32 time=120ms TTL=255
+Reply from 142.251.12.101: bytes=32 time=106ms TTL=255
+Reply from 142.251.12.101: bytes=32 time=95ms TTL=255
+
+Ping statistics for 142.251.12.101:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 84ms, Maximum = 120ms, Average = 101ms

@@ -1,0 +1,30 @@
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : DESKTOP-EI1R80O
+   Primary Dns Suffix  . . . . . . . : 
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Intel(R) PRO/1000 MT Desktop Adapter
+   Physical Address. . . . . . . . . : 08-00-27-8E-DB-4A
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   IPv6 Address. . . . . . . . . . . : fd17:625c:f037:2:f18b:6559:90e2:684e(Preferred) 
+   Temporary IPv6 Address. . . . . . : fd17:625c:f037:2:f46c:150b:1d53:72fe(Preferred) 
+   Link-local IPv6 Address . . . . . : fe80::13d2:50ff:805b:e6ea%3(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 10.0.2.15(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : Thursday, November 27, 2025 3:18:33 PM
+   Lease Expires . . . . . . . . . . : Friday, November 28, 2025 3:59:25 PM
+   Default Gateway . . . . . . . . . : fe80::2%3
+                                       10.0.2.2
+   DHCP Server . . . . . . . . . . . : 10.0.2.2
+   DHCPv6 IAID . . . . . . . . . . . : 101187623
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-30-B8-12-2C-08-00-27-8E-DB-4A
+   DNS Servers . . . . . . . . . . . : 10.240.148.8
+   NetBIOS over Tcpip. . . . . . . . : Enabled
